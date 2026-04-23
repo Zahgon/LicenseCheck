@@ -142,7 +142,7 @@ class LocalPackageInfo:
 		)
 
 	def get_name(self) -> str | None:
-		return meta_get(self.meta, "Name")
+		pass
 
 	def get_version(self) -> str | None:
 		return meta_get(self.meta, "Version")
@@ -213,8 +213,7 @@ class RemotePackageInfo:
 		)
 
 	def get_name(self) -> str | None:
-		self.poke_pypi()
-		return meta_get(self.raw_data, "name")
+		pass
 
 	def get_version(self) -> str | None:
 		self.poke_pypi()
